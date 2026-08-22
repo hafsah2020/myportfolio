@@ -1,518 +1,592 @@
 <!DOCTYPE html>
 
-<html lang="en"><head>
+<html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Hafsah Anibaba | Geophysicist · Signal Analysis · AI Engineering</title>
+<title>Hafsah Anibaba - Geophysicist · Signal Analysis · AI Engineering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed": "#e0e3e5",
+                "on-surface": "#1b1b1d",
+                "outline": "#76777d",
+                "surface-container-high": "#eae7e9",
+                "secondary-container": "#e0e3e5",
+                "on-background": "#1b1b1d",
+                "primary": "#000000",
+                "surface-container": "#f0edef",
+                "tertiary-fixed-dim": "#dec29a",
+                "text-muted": "#64748B",
+                "background": "#fcf8fa",
+                "on-secondary": "#ffffff",
+                "on-secondary-container": "#626567",
+                "inverse-on-surface": "#f3f0f2",
+                "tertiary": "#000000",
+                "on-primary-container": "#7c839b",
+                "tertiary-container": "#271901",
+                "on-secondary-fixed-variant": "#444749",
+                "on-primary-fixed-variant": "#3f465c",
+                "surface": "#fcf8fa",
+                "surface-variant": "#e4e2e4",
+                "outline-variant": "#c6c6cd",
+                "on-secondary-fixed": "#191c1e",
+                "on-tertiary": "#ffffff",
+                "error-container": "#ffdad6",
+                "primary-fixed": "#dae2fd",
+                "surface-bright": "#fcf8fa",
+                "error": "#ba1a1a",
+                "on-primary": "#ffffff",
+                "teal-accent": "#0D9488",
+                "secondary": "#5c5f61",
+                "surface-container-highest": "#e4e2e4",
+                "secondary-fixed-dim": "#c4c7c9",
+                "surface-dim": "#dcd9db",
+                "on-error": "#ffffff",
+                "surface-container-low": "#f6f3f5",
+                "on-tertiary-container": "#98805d",
+                "on-error-container": "#93000a",
+                "inverse-primary": "#bec6e0",
+                "on-surface-variant": "#45464d",
+                "primary-container": "#131b2e",
+                "on-primary-fixed": "#131b2e",
+                "surface-border": "#E2E8F0",
+                "inverse-surface": "#303032",
+                "on-tertiary-fixed-variant": "#574425",
+                "on-tertiary-fixed": "#271901",
+                "primary-fixed-dim": "#bec6e0",
+                "tertiary-fixed": "#fcdeb5",
+                "amber-accent": "#D97706",
+                "surface-container-lowest": "#ffffff",
+                "surface-tint": "#565e74"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "md": "16px",
+                "lg": "24px",
+                "gutter": "24px",
+                "xxl": "80px",
+                "xs": "4px",
+                "xl": "48px",
+                "base": "8px",
+                "container-max": "1280px",
+                "sm": "8px"
+        },
+        "fontFamily": {
+                "headline-md": [
+                        "Inter"
+                ],
+                "label-caps": [
+                        "Inter"
+                ],
+                "headline-lg-mobile": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "body-sm": [
+                        "Inter"
+                ],
+                "code-snippet": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "headline-xl": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-caps": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "36px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "code-snippet": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
 <style>
-    *{margin:0;padding:0;box-sizing:border-box}
-    :root{
-        --green:#0f6e56;
-        --green2:#1d9e75;
-        --green3:#e1f5ee;
-        --amber:#7a5c1e;
-        --amber2:#fdf3e0;
-        --ink:#1a1a1a;
-        --ink2:#444;
-        --ink3:#777;
-        --ink4:#aaa;
-        --bg:#ffffff;
-        --bg2:#f8f8f6;
-        --bg3:#f0ede6;
-        --border:#e8e5de;
-        --sans:'Segoe UI',system-ui,sans-serif;
-        --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-        --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-        --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-    }
-    
-    body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;scroll-behavior:smooth;overflow-x:hidden;width:100%}
-    
-    /* Reveal Animations Base */
-    .reveal {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
-        will-change: transform, opacity;
-    }
-    .reveal.active {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    
-    .reveal-left {
-        opacity: 0;
-        transform: translateX(-30px);
-        transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
-    }
-    .reveal-left.active {
-        opacity: 1;
-        transform: translateX(0);
-    }
-
-    nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:0 1rem;display:flex;justify-content:space-between;align-items:center;height:60px}
-    .nav-logo{font-size:1.1rem;font-weight:700;color:var(--ink);text-decoration:none;z-index:110}.nav-logo span{color:var(--green)}
-    .nav-links{display:none;gap:1.5rem;list-style:none}.nav-links a{font-size:13px;color:var(--ink3);text-decoration:none;font-weight:500;transition:color 0.2s}.nav-links a:hover{color:var(--green)}
-    .nav-avail{font-size:10px;background:var(--green3);color:var(--green);padding:4px 10px;border-radius:20px;font-weight:600;letter-spacing:0.04em;white-space:nowrap}
-
-    .menu-toggle{display:flex;align-items:center;justify-content:center;background:none;border:none;color:var(--ink);cursor:pointer;z-index:110;padding:5px;transition:transform 0.2s}.menu-toggle:active{transform:scale(0.9)}
-    .nav-drawer{position:fixed;top:0;right:-100%;width:85%;max-width:320px;height:100vh;background:#fff;box-shadow:-5px 0 15px rgba(0,0,0,0.05);transition:right 0.4s cubic-bezier(0.4, 0, 0.2, 1);z-index:105;padding:80px 2rem 2rem;display:flex;flex-direction:column;gap:1.5rem}.nav-drawer.active{right:0}
-    .nav-drawer-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.3);backdrop-filter:blur(2px);opacity:0;visibility:hidden;transition:all 0.4s ease;z-index:104}.nav-drawer-overlay.active{opacity:1;visibility:visible}
-    .drawer-links{list-style:none;display:flex;flex-direction:column;gap:1.5rem}.drawer-links a{font-size:1.1rem;color:var(--ink);text-decoration:none;font-weight:600;transition:color 0.2s}.drawer-links a:hover{color:var(--green)}
-
-    #hero{padding:2rem 1rem 3rem;max-width:1100px;margin:0 auto}
-    .hero-top-grid{display:flex;flex-direction:column-reverse;gap:2.5rem;margin-bottom:3rem;text-align:center}
-    
-    /* Hero Entrance Stagger */
-    .hero-badge { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards; opacity: 0; }
-    .hero-name { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s forwards; opacity: 0; }
-    .hero-title { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s forwards; opacity: 0; }
-    .hero-chips { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards; opacity: 0; justify-content: center; }
-    .hero-desc { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.4s forwards; opacity: 0; margin-left: auto; margin-right: auto; }
-    .hero-btns { animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.5s forwards; opacity: 0; justify-content: center; }
-    .hero-img-wrap { animation: fadeInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.2s forwards; opacity: 0; }
-
-    @keyframes fadeInUp {
-        from { opacity: 0; transform: translateY(20px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-
-    .hero-badge{display:inline-block;font-size:11px;background:var(--green3);color:var(--green);padding:5px 12px;border-radius:20px;font-weight:600;letter-spacing:0.05em;margin-bottom:1rem}
-    .hero-name{font-size:clamp(2.2rem, 9vw, 3rem);font-weight:800;color:var(--ink);line-height:1.1;margin-bottom:0.75rem}.hero-name em{color:var(--green);font-style:normal}
-    .hero-title{font-size:1rem;color:var(--ink3);margin-bottom:1.25rem;font-weight:400}
-    .hero-chips{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.5rem}
-    .chip{font-size:11px;padding:4px 12px;border-radius:20px;background:var(--bg3);color:var(--ink2);font-weight:500;transition:all 0.2s}
-    .chip:hover{background:var(--border);transform:translateY(-1px)}
-    .chip-g{background:var(--green3);color:var(--green)}.chip-a{background:var(--amber2);color:var(--amber)}
-    .hero-desc{font-size:14px;color:var(--ink3);line-height:1.8;margin-bottom:1.75rem;max-width:600px}
-    .hero-btns{display:flex;gap:0.75rem;flex-wrap:wrap}
-    
-    .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;transition:all 0.3s cubic-bezier(0.4, 0, 0.2, 1);cursor:pointer;border:none;text-align:center;position:relative;overflow:hidden}
-    .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-md)}
-    .btn-green{background:var(--green);color:#fff}.btn-green:hover{background:var(--green2)}
-    .btn-outline{border:1.5px solid var(--border);color:var(--ink2);background:transparent}.btn-outline:hover{border-color:var(--green);color:var(--green)}
-    
-    .hero-img-wrap{position:relative;width:100%;max-width:320px;margin:0 auto}
-    .hero-img-placeholder{width:100%;aspect-ratio:1/1;border-radius:50%;background:linear-gradient(135deg,var(--green3),var(--bg3));display:flex;flex-direction:column;align-items:center;justify-content:center;object-fit:cover;box-shadow:var(--shadow-lg)}
-    .hero-card{position:absolute;bottom:0;right:0;background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px 14px;box-shadow:0 4px 16px rgba(0,0,0,0.08);transition:transform 0.3s ease;animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) 0.8s forwards; opacity: 0; text-align: left;}
-    
-    .hero-info-grid{display:grid;grid-template-columns:1fr;gap:1.25rem;margin-top:2rem}
-    .info-box{background:var(--bg2);border:1px solid var(--border);padding:1.5rem;border-radius:12px;transition:all 0.3s ease;opacity:0;transform:translateY(20px)}
-    .info-box.active{opacity:1;transform:translateY(0)}
-    .info-box h4{font-size:13px;font-weight:700;color:var(--green);margin-bottom:0.5rem;text-transform:uppercase;letter-spacing:0.05em}
-    .info-box p{font-size:13px;color:var(--ink3);line-height:1.6}
-
-    .ticker{background:var(--bg3);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:12px 0;overflow:hidden;white-space:nowrap}
-    .ticker-inner{display:inline-block;animation:ticker 45s linear infinite}
-    @keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-    .ticker-item{display:inline-block;font-size:12px;color:var(--ink3);font-weight:500;padding:0 2rem}.ticker-item span{color:var(--green);margin-right:0.5rem}
-
-    .section{padding:3.5rem 1rem;max-width:1100px;margin:0 auto}
-    .section-alt{background:var(--bg2)}
-    .sec-header{margin-bottom:2rem}
-    .sec-label{font-size:11px;font-weight:700;color:var(--green);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.4rem}
-    .sec-title{font-size:1.65rem;font-weight:800;color:var(--ink);line-height:1.2}.sec-title em{color:var(--green);font-style:normal}
-    .sec-sub{font-size:14px;color:var(--ink3);margin-top:0.6rem;max-width:600px}
-
-    .about-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
-    .about-body p{font-size:14px;color:var(--ink2);line-height:1.9;margin-bottom:1.2rem}
-    #about em { color: var(--green); font-style: italic; font-weight: inherit; }
-    .about-meta{display:grid;gap:0.25rem}
-    .meta-row{display:flex;justify-content:space-between;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--border);font-size:13px}
-    .meta-key{color:var(--ink3);flex-shrink:0}
-    .meta-val{color:var(--ink);font-weight:600;text-align:right;padding-left:1rem;word-break:break-word}.meta-val a{color:var(--green);text-decoration:none}
-
-    .skills-grid-wrap{display:flex;flex-direction:column;gap:1rem}
-    .skill-row{display:flex;flex-wrap:wrap;gap:0.75rem}
-    .skill-tag{background:#fff;border:1.5px solid var(--border);padding:8px 16px;border-radius:50px;font-size:12px;font-weight:600;color:var(--ink2);transition:all 0.3s ease;cursor:default}
-    .skill-tag:hover{border-color:var(--green);color:var(--green);transform:translateY(-2px)}
-
-    .proj-grid{display:grid;grid-template-columns:1fr;gap:1.5rem}
-    .proj-card{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:all 0.4s cubic-bezier(0.4, 0, 0.2, 1)}
-    .proj-img-ph{width:100%;height:180px;display:flex;align-items:center;justify-content:center;font-size:13px;padding:1rem;text-align:center;color:var(--ink);font-weight:700;background:var(--green3)}
-    .proj-body{padding:1.5rem;flex-grow:1}.proj-body h3{font-size:17px;color:var(--ink);margin-bottom:0.75rem}.proj-body p{font-size:14px;color:var(--ink3);line-height:1.6}
-    .proj-footer{padding:1.25rem 1.5rem;border-top:1px solid var(--border);background:var(--bg2)}.proj-footer a{font-size:13px;color:var(--green);font-weight:700;text-decoration:none}
-    .proj-action{text-align:center;margin-top:2.5rem}
-
-    .exp-edu-grid{display:grid;grid-template-columns:1fr;gap:3rem}
-    .col-title{font-size:13px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:1.5rem;border-bottom:2px solid var(--green3);padding-bottom:0.5rem;display:block}
-    .tl{display:grid;gap:1.25rem}
-    .tl-item{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.5rem;transition:all 0.3s ease}
-    .tl-summary{font-size:15px;font-weight:700;color:var(--ink)}.tl-sub{font-size:12px;color:var(--green);font-weight:600;margin-top:4px}
-    .tl-content{padding-top:1.25rem}.tl-content ul{padding-left:1.25rem;display:grid;gap:0.75rem}.tl-content li{font-size:13px;color:var(--ink3);line-height:1.6}
-    .tl-action{margin-top:1.25rem}
-
-    .papers-list{display:grid;gap:1.25rem}
-    .paper-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-decoration:none;display:block;transition:all 0.3s ease}
-    .paper-top{display:flex;flex-direction:column;gap:0.75rem;margin-bottom:1rem}
-    .paper-title{font-size:15px;font-weight:700;color:var(--ink);line-height:1.4}.paper-status{align-self:flex-start;font-size:9px;background:var(--bg3);color:var(--ink2);padding:4px 8px;border-radius:4px;text-transform:uppercase;font-weight:700;letter-spacing:0.05em}
-    .paper-desc{font-size:13px;color:var(--ink3);line-height:1.6}
-
-    .contact-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
-    .contact-links{display:grid;gap:1rem}
-    .c-link{display:flex;align-items:center;gap:1rem;padding:16px;border:1px solid var(--border);border-radius:12px;text-decoration:none;transition:all 0.3s ease;background:#fff}
-    .c-icon{width:40px;height:40px;border-radius:8px;background:var(--bg3);display:flex;align-items:center;justify-content:center;color:var(--green);flex-shrink:0}
-    
-    footer{background:var(--ink);padding:4rem 1rem 3rem;text-align:center}
-    .footer-logo{font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:0.75rem}.footer-tagline{font-size:12px;color:#aaa;margin-bottom:2rem;line-height:1.5;max-width:280px;margin-left:auto;margin-right:auto}
-    .footer-social{display:flex;justify-content:center;gap:1.5rem;margin-bottom:2rem}.footer-social a{color:#aaa;transition:color 0.2s;display:flex;align-items:center;justify-content:center}.footer-social a:hover{color:#fff}
-    .footer-links{display:flex;justify-content:center;gap:1.25rem;flex-wrap:wrap;margin-bottom:2rem}.footer-links a{font-size:13px;color:#aaa;text-decoration:none;transition:color 0.2s}.footer-links a:hover{color:#fff}
-    .footer-copy{font-size:11px;color:#555;border-top:1px solid #222;padding-top:1.5rem}
-
-    @media(min-width:850px){
-        nav{padding:0 2rem}.nav-links{display:flex}.menu-toggle{display:none}
-        #hero{padding:4rem 2rem}
-        .hero-top-grid{display:grid;grid-template-columns:1fr 360px;gap:4rem;align-items:center;text-align:left}
-        .hero-chips{justify-content:flex-start}
-        .hero-desc{margin-left:0;margin-right:0}
-        .hero-btns{justify-content:flex-start}
-        .hero-img-wrap{max-width:none;margin:0}
-        .hero-img-placeholder{aspect-ratio:3/4;border-radius:12px}
-        .hero-card{left:-20px;right:auto;bottom:30px}
-        .hero-info-grid{grid-template-columns:repeat(3,1fr);gap:1.5rem}
-        .section{padding:5rem 2rem}
-        .about-grid{grid-template-columns:1fr 320px;gap:4rem}
-        .proj-grid{grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
-        .exp-edu-grid{grid-template-columns:1fr 1fr;gap:4rem}
-        .contact-grid{grid-template-columns:1fr 1fr;gap:4rem}
-        .paper-top{flex-direction:row;justify-content:space-between;align-items:start}
-        .paper-title{font-size:16px}
-    }
-
-    @media(max-width:400px) {
-        .hero-name { font-size: 2rem; }
-        .btn { width: 100%; }
-        .meta-row { flex-direction: column; gap: 4px; }
-        .meta-val { padding-left: 0; text-align: left; }
-    }
-</style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+    </style>
 </head>
-<body>
-<nav>
-<a class="nav-logo" href="#">Hafsah<span>.</span></a>
-<ul class="nav-links">
-<li><a href="#about">About</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#projects">Work</a></li>
-<li><a href="#papers">Research</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-<button aria-label="Toggle Menu" class="menu-toggle" id="menuToggle">
-<span class="material-symbols-outlined">menu</span>
-</button>
+<body class="min-h-screen font-body-md antialiased text-on-background relative">
+<!-- STITCH_SHADER_START:ANIMATION_15 class="fixed inset-0 w-full h-full -z-10" -->
+<div class="fixed inset-0 w-full h-full -z-10" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_15" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_15');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+
+// Simplex noise inspired wave function
+float wave(vec2 uv, float speed, float freq, float amp, float shift) {
+    float w = sin(uv.x * freq + u_time * speed + shift);
+    w += sin(uv.x * freq * 0.5 + u_time * speed * 0.8 + shift * 1.2) * 0.5;
+    return w * amp;
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Adjust aspect ratio
+    float aspect = u_resolution.x / u_resolution.y;
+    vec2 p = uv;
+    p.x *= aspect;
+
+    // Background color: Clean white
+    vec3 color = vec3(1.0);
+    
+    // Mouse interaction: subtle influence on wave amplitude/frequency
+    float mouseDist = length(uv - (u_mouse / u_resolution));
+    float mouseInfluence = smoothstep(0.5, 0.0, mouseDist) * 0.2;
+
+    // Define signal colors from design system (Teal, Amber, Blue, Coral)
+    vec3 c_teal = vec3(0.078, 0.722, 0.651); // #14B8A6
+    vec3 c_amber = vec3(0.961, 0.620, 0.043); // #F59E0B
+    vec3 c_blue = vec3(0.353, 0.710, 0.941); // Soft Blue
+    vec3 c_coral = vec3(0.961, 0.502, 0.447); // Coral/Salmon
+
+    // Create multiple overlapping wavy lines
+    float thickness = 0.0025;
+    float glow = 0.008;
+
+    // Wave 1: Teal (Data/Energy)
+    float w1 = wave(uv, 1.2, 8.0, 0.05 + mouseInfluence, 0.0);
+    float d1 = abs(uv.y - (0.5 + w1));
+    color = mix(color, c_teal, smoothstep(thickness + glow, thickness, d1) * 0.6);
+
+    // Wave 2: Amber (Insight/Consulting)
+    float w2 = wave(uv, 0.8, 6.0, 0.04 + mouseInfluence, 2.1);
+    float d2 = abs(uv.y - (0.48 + w2));
+    color = mix(color, c_amber, smoothstep(thickness + glow, thickness, d2) * 0.5);
+
+    // Wave 3: Blue
+    float w3 = wave(uv, 1.5, 10.0, 0.03 + mouseInfluence, 4.5);
+    float d3 = abs(uv.y - (0.52 + w3));
+    color = mix(color, c_blue, smoothstep(thickness + glow, thickness, d3) * 0.4);
+
+    // Wave 4: Coral
+    float w4 = wave(uv, 1.0, 7.5, 0.06 + mouseInfluence, 1.2);
+    float d4 = abs(uv.y - (0.5 + w4));
+    color = mix(color, c_coral, smoothstep(thickness + glow, thickness, d4) * 0.4);
+
+    // Add some subtle grain/texture for a technical feel
+    float noise = fract(sin(dot(uv, vec2(12.9898, 78.233))) * 43758.5453);
+    color -= noise * 0.02;
+
+    gl_FragColor = vec4(color, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_15 -->
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 border-b border-surface-border bg-background/95 backdrop-blur-sm h-[80px]">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-lg h-full">
+<div class="text-headline-md font-headline-md font-bold tracking-tighter text-on-background">
+                GEO/AI.LAB
+            </div>
+<div class="hidden md:flex gap-lg items-center">
+<a class="text-body-sm font-body-sm text-teal-accent border-b-2 border-teal-accent pb-1 cursor-pointer active:opacity-80" href="#about">About</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-teal-accent transition-colors duration-150 cursor-pointer active:opacity-80" href="#skills">Skills</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-teal-accent transition-colors duration-150 cursor-pointer active:opacity-80" href="#experience">Experience</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-teal-accent transition-colors duration-150 cursor-pointer active:opacity-80" href="#work">Work</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-teal-accent transition-colors duration-150 cursor-pointer active:opacity-80" href="#research">Research</a>
+<a class="text-body-sm font-body-sm text-on-surface-variant hover:text-teal-accent transition-colors duration-150 cursor-pointer active:opacity-80" href="#contact">Contact</a>
+</div>
+<button class="bg-teal-accent/10 border border-teal-accent text-teal-accent font-body-sm text-body-sm px-4 py-2 rounded flex items-center gap-2 hover:bg-teal-accent/20 transition-colors">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">download</span>
+                Download CV
+            </button>
+</div>
 </nav>
-<!-- Mobile Navigation Drawer -->
-<div class="nav-drawer-overlay" id="drawerOverlay"></div>
-<aside class="nav-drawer" id="navDrawer">
-<ul class="drawer-links">
-<li><a href="#about">About</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#projects">Work</a></li>
-<li><a href="#papers">Research</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-<div style="margin-top:auto">
-<a class="nav-avail">OPEN TO RESEARCH & GRAD OPPORTUNITIES</a>
-</div>
-</aside>
-<section id="hero">
-<div class="hero-top-grid">
+<!-- Hero Section -->
+<section class="pt-[140px] pb-xxl px-lg max-w-container-max mx-auto" id="hero">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 flex flex-col gap-xl">
 <div>
-<div class="hero-badge">Geophysicist · Signal Analysis · AI Engineering</div>
-<h1 class="hero-name">Hafsah Anibaba</h1>
-<p class="hero-desc">Earth signal analysis using AI engineering, for optimal and sustainable energy resource and environmental management.</p>
-<div class="hero-btns">
-<a class="btn btn-green" href="#projects">View My Work</a>
+<div class="text-body-sm font-body-sm text-on-surface-variant mb-2">Geophysicist · Signal Analysis · AI Engineering</div>
+<h1 class="text-headline-xl font-headline-xl text-on-background mb-6">Hafsah Anibaba</h1>
+<p class="text-body-lg font-body-lg max-w-2xl text-on-surface-variant" style="color: rgb(30, 41, 59);">Earth signal analysis using AI engineering, for optimal and sustainable energy resource and environmental management.</p>
+</div>
+<div class="flex gap-4">
+<a class="bg-teal-accent text-on-primary font-body-sm text-body-sm px-6 py-3 rounded flex items-center gap-2 hover:bg-teal-accent/90 transition-colors" href="#work">
+                        View My Work
+                        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
 </div>
 </div>
-<div class="hero-img-wrap">
-<img alt="Hafsah Anibaba - Geophysicist" class="hero-img-placeholder" src="img/profile.png"/>
+<div class="md:col-span-5 relative mt-12 md:mt-0">
+<div class="relative w-full aspect-[3/4] border border-surface-border rounded overflow-hidden p-2 bg-surface-container-lowest">
+<img alt="Hafsah Anibaba Profile" class="w-full h-full object-cover rounded opacity-90 transition-all duration-500" src="https://lh3.googleusercontent.com/aida/AEtjO1UXkYgNlZxAQv0IrZtaUeZc7-ERkO6dVkKDy4bzLVqbHrKhnGiqVldOs_8x-bOPGpwWkWHHgmxjpLioux7AICnsPoX4pk7OeJ2zpV0mdftUzdq5Tzpvgi4gGlaIT9u_kln1DldZ2bo5hhyo0zJin2D_6OCJiJnV96Q8pwxkh7b_pQWMKKaMWasI0-BpSlfr3EK66EXAaAFiQHAvvYrtT-TDv7B_2ro_jZC5W3ICMNMom-sO0m6yPueWL_Yj"/>
+<div class="absolute inset-0 border border-teal-accent/30 rounded m-4 pointer-events-none"></div>
 </div>
 </div>
-<div class="hero-info-grid">
-<div class="info-box reveal active">
-<h4>AI/ML for Geophysics</h4>
-<p>Applying machine learning to seismic interpretation and subsurface signal analysis — automating fault detection, facies classification, and horizon mapping.</p>
 </div>
-<div class="info-box reveal active" style="transition-delay: 0.1s">
-<h4>Seismic Interpretation & Petrophysics</h4>
-<p>Well correlation, fault interpretation, seismic horizon mapping, and petrophysical analysis, grounded in hands-on fieldwork.</p>
+<!-- Core Focus Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-xxl pt-xxl border-t border-surface-border">
+<div class="bg-surface-container-lowest border border-surface-border rounded p-6 hover:border-teal-accent/50 transition-colors">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-teal-accent">memory</span>
+<h3 class="text-body-md font-headline-md text-on-background">AI/ML for Geophysics</h3>
 </div>
-<div class="info-box reveal active" style="transition-delay: 0.2s">
-<h4>Signal Processing & Python Engineering</h4>
-<p>Building computational tools in Python to extract, process, and interpret signals from subsurface data.</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant" style="color: rgb(30, 41, 59);">Applying machine learning to seismic interpretation and subsurface signal analysis — automating fault detection, facies classification, and horizon mapping.</p>
+</div>
+<div class="bg-surface-container-lowest border border-surface-border rounded p-6 hover:border-teal-accent/50 transition-colors">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-teal-accent">layers</span>
+<h3 class="text-body-md font-headline-md text-on-background">Seismic Interpretation &amp; Petrophysics</h3>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant" style="color: rgb(30, 41, 59);">Well correlation, fault interpretation, seismic horizon mapping, and petrophysical analysis, grounded in hands-on fieldwork.</p>
+</div>
+<div class="bg-surface-container-lowest border border-surface-border rounded p-6 hover:border-teal-accent/50 transition-colors">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-teal-accent">code</span>
+<h3 class="text-body-md font-headline-md text-on-background">Signal Processing &amp; Python</h3>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant" style="color: rgb(30, 41, 59);">Building computational tools in Python to extract, process, and interpret signals from subsurface data.</p>
 </div>
 </div>
 </section>
-<div class="ticker">
-<div class="ticker-inner">
-<span class="ticker-item"><span>·</span> Petroleum Geoscience</span>
-<span class="ticker-item"><span>·</span> Seismic Interpretation</span>
-<span class="ticker-item"><span>·</span> Machine Learning</span>
-<span class="ticker-item"><span>·</span> Petrophysics</span>
-<span class="ticker-item"><span>·</span> Well Log Analysis</span>
-<span class="ticker-item"><span>·</span> Signal Processing</span>
-<span class="ticker-item"><span>·</span> Python</span>
-<span class="ticker-item"><span>·</span> AI Engineering</span>
-<span class="ticker-item"><span>·</span> Petroleum Geoscience</span>
-<span class="ticker-item"><span>·</span> Seismic Interpretation</span>
-<span class="ticker-item"><span>·</span> Machine Learning</span>
-<span class="ticker-item"><span>·</span> Petrophysics</span>
-<span class="ticker-item"><span>·</span> Well Log Analysis</span>
-<span class="ticker-item"><span>·</span> Signal Processing</span>
-<span class="ticker-item"><span>·</span> Python</span>
-<span class="ticker-item"><span>·</span> AI Engineering</span>
+<!-- About Me Section -->
+<section class="py-xxl px-lg border-t border-surface-border bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm mb-12">
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase">About Me</span>
+<h2 class="text-headline-lg font-headline-lg text-on-background">Geophysicist &amp; <span class="italic text-teal-accent">AI Engineer</span></h2>
 </div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 flex flex-col gap-6 text-body-lg font-body-lg text-on-surface-variant bg-surface-container-lowest p-8 rounded-xl border border-surface-border" style="color: rgb(30, 41, 59);">
+<p class="">Growing up in Nigeria, irregular power supply has always been the norm, and it has hindered productivity a great deal.</p>
+<p class="">I'm a geophysicist, and I get into flow when I'm playing with signals and working with them to make sense of what they reveal. Geophysics gives me that opportunity, interpreting what lies kilometres beneath the surface.</p>
+<p class="">Nigeria sits on untapped gas reservoirs large enough to transform its energy landscape, yet gas continues to be flared because capturing it isn't considered economically viable. That realisation is part of why I want to join hands with professionals to develop sustainable ways to tap into our resources while being responsible for the environment.</p>
+<p class="">My core focus is subsurface geophysics: understanding what lies beneath the surface, and applying Python and machine learning to interpret it faster and with greater confidence.</p>
 </div>
-<div class="section-alt" id="about-section">
-<div class="section reveal active" id="about">
-<div class="sec-header">
-<div class="sec-label">About Me</div>
-<h2 class="sec-title">Geophysicist & <em>AI Engineer</em></h2>
-</div>
-<div class="about-grid">
-<div class="about-body">
-   <p>Growing up in Nigeria, irregular power supply has always been the norm, and it has hindered productivity a great deal.</p>
-<p>I'm a geophysics graduate, and I get into flow when I'm playing with signals and working with them to make sense of what they reveal. Geophysics gives me that opportunity, interpreting what lies kilometres beneath the surface.</p>
-<p>Nigeria sits on untapped gas reservoirs large enough to transform its energy landscape, yet gas continues to be flared because capturing it isn't considered economically viable. That realisation is part of why I want to join hands with professionals to develop sustainable ways to tap into our resources while being responsible for the environment.</p>
-<p>My core focus is subsurface geophysics: understanding what lies beneath the surface, and applying Python and machine learning to interpret it faster and with greater confidence.</p>
-</div>
-<div class="about-meta reveal active" style="transition-delay: 0.2s">
-<div class="meta-row"><span class="meta-key">Degree</span><span class="meta-val">B.Sc (Hons) Geophysics</span></div>
-<div class="meta-row"><span class="meta-key">Location</span><span class="meta-val">Lagos, Nigeria</span></div>
-</div>
-</div>
-</div>
-</div>
-<div class="section reveal active" id="skills">
-<div class="sec-header">
-<div class="sec-label">Skills &amp Knowledge</div>
-<h2 class="sec-title">Technical <em>Capabilities</em></h2>
-<p class="sec-sub">A toolkit spanning subsurface analysis, signal processing, and machine learning.</p>
-</div>
-<div class="skills-grid-wrap">
-<div class="skill-row">
-<span class="skill-tag">Python</span>
-<span class="skill-tag">Machine Learning</span>
-<span class="skill-tag">Signal Processing</span>
-<span class="skill-tag">Seismic Interpretation</span>
-<span class="skill-tag">Well Log Analysis</span>
-<span class="skill-tag">Petrophysics</span>
-<span class="skill-tag">Pandas</span>
-<span class="skill-tag">Petrel</span>
-</div>
-</div>
-</div>
-<div class="section-alt" id="projects">
-<div class="section reveal active">
-<div class="sec-header">
-<div class="sec-label">Work</div>
-<h2 class="sec-title">Featured <em>Projects</em></h2>
-</div>
-<div class="proj-grid">
-<div class="proj-card">
-<div class="proj-body">
-<h2 class="sec-title">9-Well Field Reservoir Study</h2>
-<p>Full petrophysical analysis using Python scripts to derive porosity and fluid saturation across multiple wells for economic field valuation.</p>
-</div>
-<div class="proj-footer">
-<a href="https://sites.google.com/view/hafsahanibabait/project">View Case Study →</a>
-</div>
-</div>
-<div class="proj-card">
-<div class="proj-body">
-<h3>Seismic Signal Analysis with Machine Learning</h3>
-<p>Coming soon: applying machine learning to open seismic datasets for fault detection and facies classification.</p>
-</div>
-<div class="proj-footer">
-<a href="https://hafsahanibaba.hashnode.dev/">Follow Progress →</a>
-</div>
-</div>
-</div>
-<div class="proj-action">
-<a class="btn btn-outline" href="https://hafsahanibaba.hashnode.dev/">View All Projects</a>
-</div>
-</div>
-</div>
-<div class="section reveal active" id="experience">
-<div class="sec-header">
-<div class="sec-label">Background</div>
-<h2 class="sec-title">Education &amp; <em>Experience</em></h2>
-</div>
-<div class="exp-edu-grid">
-<div>
-<h3 class="col-title">Experience</h3>
-<div class="tl">
-<div class="tl-item reveal active">
-<div class="tl-summary">Data Analyst | DEER Nigeria</div>
-<div class="tl-sub">2025 – Present · Lagos, Nigeria</div>
-<div class="tl-content">
-<ul>
-<li>Designing and tracking KPIs for business growth</li>
-<li>Translating complex datasets into strategic insight for technical and non-technical stakeholders</li>
-<li>Building data culture</li>
-</ul>
-</div>
-</div>
-<div class="tl-item reveal active">
-<div class="tl-summary">Geophysics Intern | Oando PLC</div>
-<div class="tl-sub">2024 · Nigeria</div>
-<div class="tl-content">
-<ul>
-<li>Used Python for petrophysical analysis across 9 wells in a field</li>
-<li>Well correlation using Petrel software</li> 
-<li>Applied fault interpretation and seismic horizon mapping</li>
-</ul>
-</div>
-</div>
-</div>
-<div class="tl-action">
-<a class="btn btn-outline" href="experience.html" style="width: 100%;">View past experience</a>
-</div>
+<div class="md:col-span-4 flex flex-col gap-6">
+<div class="p-6 border border-surface-border rounded bg-surface-container-lowest rounded-xl p-8">
+<div class="mb-4">
+<span class="block text-label-caps font-label-caps text-on-surface-variant mb-1">Degree</span>
+<span class="block text-body-md font-headline-md text-on-background">B.Sc (Hons) Geophysics</span>
 </div>
 <div>
-<h3 class="col-title">Education</h3>
-<div class="tl">
-<div class="tl-item reveal active">
-<div class="tl-summary">BSc. Geophysics | UNILAG</div>
-<div class="tl-sub">2017 – 2024 · 4.06 CGPA</div>
-<div class="tl-content">
-<ul>
-<li>Specialised in GIS, Geothermal Energy, and Quantitative Geophysics</li>
-<li>Applied Python programming to geophysical analysis</li>
-<li>Led research combining subsurface analysis with data science</li>
-</ul>
-</div>
-</div>
-<div class="tl-item reveal active">
-<div class="tl-summary">Millennium Fellowship</div>
-<div class="tl-sub">2023 · Global Leadership Program</div>
-<div class="tl-content">
-<ul>
-<li>Selected for a leadership program by MCN and UNAI</li>
-<li>Advanced Sustainable Development Goals through impact projects</li>
-</ul>
-</div>
-</div>
-</div>
-<div class="tl-action">
-<a class="btn btn-outline" href="education.html" style="width: 100%;">View learning history</a>
+<span class="block text-label-caps font-label-caps text-on-surface-variant mb-1">Location</span>
+<span class="block text-body-md font-headline-md text-on-background flex items-center gap-2">
+<span class="material-symbols-outlined text-teal-accent text-[18px]">location_on</span>
+                                Lagos, Nigeria
+                            </span>
 </div>
 </div>
 </div>
 </div>
-<div class="section-alt" id="papers">
-<div class="section reveal active">
-<div class="sec-header">
-<div class="sec-label">Research</div>
-<h2 class="sec-title">Published Technical <em>Papers</em></h2>
 </div>
-<div class="papers-list">
-<!-- Add research writeups here as they're completed -->
+</section>
+<!-- Technical Capabilities Section -->
+<section class="py-xxl px-lg border-t border-surface-border" id="skills">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm mb-12">
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase">Skills &amp; Knowledge</span>
+<h2 class="text-headline-lg font-headline-lg text-on-background">Technical <span class="italic text-teal-accent">Capabilities</span></h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mt-2" style="color: rgb(30, 41, 59);">A toolkit spanning subsurface analysis, signal processing, and machine learning.</p>
 </div>
-<div class="proj-action"><a class="btn btn-outline" href="https://independent.academia.edu/HafsahFolashade">View More Papers</a></div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 border border-teal-accent/30 bg-teal-accent/5 rounded text-teal-accent font-code-snippet text-code-snippet hover:bg-teal-accent/10 transition-colors">Python</span>
+<span class="px-4 py-2 border border-teal-accent/30 bg-teal-accent/5 rounded text-teal-accent font-code-snippet text-code-snippet hover:bg-teal-accent/10 transition-colors">Machine Learning</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Signal Processing</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Seismic Interpretation</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Well Log Analysis</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Petrophysics</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Pandas</span>
+<span class="px-4 py-2 border border-surface-border bg-surface-container-lowest rounded text-on-background font-code-snippet text-code-snippet hover:border-teal-accent/50 transition-colors">Petrel</span>
 </div>
 </div>
-<div class="section reveal active" id="contact">
-<div class="section">
-<div class="sec-header">
-<div class="sec-label">Get in Touch</div>
-<h2 class="sec-title">Let's work <em>together</em></h2>
+</section>
+<!-- Featured Projects Section -->
+<section class="py-xxl px-lg border-t border-surface-border bg-surface-container-low" id="work">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-sm mb-12">
+<div>
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase text-right md:text-left block w-full md:w-auto mb-2">Work</span>
+<h2 class="text-headline-lg font-headline-lg text-on-background text-right md:text-left">Featured <span class="italic text-teal-accent">Projects</span></h2>
 </div>
-<div class="contact-grid">
-<div class="contact-body">
-<p>If you're working on <strong>subsurface signal analysis, machine learning research, or graduate research opportunities in geophysics and AI</strong>, I want to hear from you.</p>
-<p style="font-size: 13px; color: var(--ink3); margin-top: 1rem; font-style: italic;">Open to research collaborations and graduate research opportunities.</p>
-</div>
-<div class="contact-links">
-<a class="c-link" href="mailto:hafsahanibaba@gmail.com">
-<div class="c-icon">
-<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
-</div>
-<div><div style="font-size: 11px; color: var(--ink3);">Email</div><div style="font-size: 14px; font-weight: 600; word-break: break-all;">hafsahanibaba@gmail.com</div></div>
-</a>
-<a class="c-link" href="https://www.linkedin.com/in/hafsah-anibaba">
-<div class="c-icon">
-<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
-</div>
-<div><div style="font-size: 11px; color: var(--ink3);">LinkedIn</div><div style="font-size: 14px; font-weight: 600;">hafsah-anibaba</div></div>
-</a>
-<a class="c-link" href="https://github.com/hafsah2020">
-<div class="c-icon">
-<svg fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.38-1.99 1.01-2.69-.1-.25-.44-1.27.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.54 1.37.2 2.39.1 2.64.63.7 1.01 1.6 1.01 2.69 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.75c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg>
-</div>
-<div><div style="font-size: 11px; color: var(--ink3);">GitHub</div><div style="font-size: 14px; font-weight: 600;">hafsah2020</div></div>
+<a class="hidden md:flex text-body-sm font-body-sm text-teal-accent items-center gap-1 hover:underline underline-offset-4" href="https://hafsahanibaba.hashnode.dev/">
+                    View All Projects <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
 </a>
 </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Project 1 -->
+<div class="group border border-surface-border rounded bg-surface-container-lowest p-8 flex flex-col justify-between hover:border-teal-accent/50 transition-colors h-full">
+<div>
+<div class="flex gap-2 mb-6 flex-wrap">
+<span class="px-2 py-1 bg-surface-container-lowest border border-surface-border rounded text-label-caps font-label-caps text-on-surface-variant">Python</span>
+<span class="px-2 py-1 bg-surface-container-lowest border border-surface-border rounded text-label-caps font-label-caps text-on-surface-variant">Petrophysics</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-background mb-4">9-Well Field Reservoir Study</h3>
+<p class="text-body-sm font-body-sm mb-8 text-on-surface-variant">
+                            Full petrophysical analysis using Python scripts to derive porosity and fluid saturation across multiple wells for economic field valuation.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-2 text-body-sm font-body-sm text-teal-accent group-hover:underline underline-offset-4 w-fit" href="https://sites.google.com/view/hafsahanibabait/project">
+                        View Case Study <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Project 2 -->
+<div class="group border border-surface-border rounded bg-surface-container-lowest p-8 flex flex-col justify-between hover:border-teal-accent/50 transition-colors h-full relative overflow-hidden">
+<div class="absolute top-4 right-4 px-3 py-1 bg-teal-accent/10 border border-teal-accent/30 rounded text-label-caps font-label-caps text-teal-accent">
+                        Coming Soon
+                    </div>
+<div>
+<div class="flex gap-2 mb-6 flex-wrap mt-6">
+<span class="px-2 py-1 bg-surface-container-lowest border border-surface-border rounded text-label-caps font-label-caps text-on-surface-variant">Machine Learning</span>
+<span class="px-2 py-1 bg-surface-container-lowest border border-surface-border rounded text-label-caps font-label-caps text-on-surface-variant">Signal Analysis</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-background mb-4">Seismic Signal Analysis with Machine Learning</h3>
+<p class="text-body-sm font-body-sm mb-8 text-on-surface-variant">
+                            Applying machine learning to open seismic datasets for fault detection and facies classification.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-2 text-body-sm font-body-sm text-teal-accent group-hover:underline underline-offset-4 w-fit" href="https://hafsahanibaba.hashnode.dev/">
+                        Follow Progress <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<a class="md:hidden mt-8 flex text-body-sm font-body-sm text-teal-accent items-center gap-1 hover:underline underline-offset-4 w-fit ml-auto" href="https://hafsahanibaba.hashnode.dev/">
+                View All Projects <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Education & Experience Section -->
+<section class="py-xxl px-lg border-t border-surface-border" id="experience">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm mb-12">
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase">Background</span>
+<h2 class="text-headline-lg font-headline-lg text-on-background">Education &amp; <span class="italic text-teal-accent">Experience</span></h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl">
+<!-- Experience -->
+<div>
+<h3 class="text-headline-md font-headline-md text-on-background mb-8 flex items-center gap-2 border-b border-surface-border pb-4">
+<span class="material-symbols-outlined text-teal-accent">work</span>
+                        Experience
+                    </h3>
+<div class="relative border-l border-surface-border ml-3 pl-8 flex flex-col gap-10"><div class="relative mb-6 bg-surface-container-lowest p-8 rounded-xl border border-surface-border"><div class="absolute w-3 h-3 bg-teal-accent rounded-full -left-[38px] top-2 shadow-[0_0_0_4px_rgba(13,148,136,0.2)]"></div><h4 class="text-body-lg font-headline-md text-on-background font-semibold">Data Analyst <span class="text-surface-border font-normal mx-2">|</span> DEER Nigeria</h4><div class="text-body-sm font-body-sm text-on-surface-variant mt-1 mb-4">2025 – Present · Lagos, Nigeria</div><ul class="list-none flex flex-col gap-2 text-body-sm font-body-sm text-on-surface-variant"><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-teal-accent/50 before:rounded-full">Designing and tracking KPIs for business growth</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-teal-accent/50 before:rounded-full">Translating complex datasets into strategic insight for technical and non-technical stakeholders</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-teal-accent/50 before:rounded-full">Building data culture</li></ul></div><div class="relative bg-surface-container-lowest p-8 rounded-xl border border-surface-border"><div class="absolute w-3 h-3 bg-surface-border rounded-full -left-[38px] top-2 border-2 border-background"></div><h4 class="text-body-lg font-headline-md text-on-background font-semibold">Geophysics Intern <span class="text-surface-border font-normal mx-2">|</span> Oando PLC</h4><div class="text-body-sm font-body-sm text-on-surface-variant mt-1 mb-4">2024 · Nigeria</div><ul class="list-none flex flex-col gap-2 text-body-sm font-body-sm text-on-surface-variant"><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-surface-border before:rounded-full">Used Python for petrophysical analysis across 9 wells in a field</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-surface-border before:rounded-full">Well correlation using Petrel software</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-surface-border before:rounded-full">Applied fault interpretation and seismic horizon mapping</li></ul></div></div>
+<a class="mt-8 flex text-body-sm font-body-sm text-teal-accent items-center gap-1 hover:underline underline-offset-4" href="https://www.linkedin.com/in/hafsah-anibaba/">
+                        View past experience <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Education -->
+<div>
+<h3 class="text-headline-md font-headline-md text-on-background mb-8 flex items-center gap-2 border-b border-surface-border pb-4">
+<span class="material-symbols-outlined text-amber-accent">school</span>
+                        Education
+                    </h3>
+<div class="relative border-l border-surface-border ml-3 pl-8 flex flex-col gap-10"><div class="relative mb-6 bg-surface-container-lowest p-8 rounded-xl border border-surface-border"><div class="absolute w-3 h-3 bg-amber-accent rounded-full -left-[38px] top-2 shadow-[0_0_0_4px_rgba(217,119,6,0.2)]"></div><h4 class="text-body-lg font-headline-md text-on-background font-semibold">BSc. Geophysics <span class="text-surface-border font-normal mx-2">|</span> UNILAG</h4><div class="text-body-sm font-body-sm text-on-surface-variant mt-1 mb-4">2017 – 2024 · 4.06 CGPA</div><ul class="list-none flex flex-col gap-2 text-body-sm font-body-sm text-on-surface-variant"><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-amber-accent/50 before:rounded-full">Specialised in GIS, Geothermal Energy, and Quantitative Geophysics</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-amber-accent/50 before:rounded-full">Applied Python programming to geophysical analysis</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-amber-accent/50 before:rounded-full">Led research combining subsurface analysis with data science</li></ul></div><div class="relative bg-surface-container-lowest p-8 rounded-xl border border-surface-border"><div class="absolute w-3 h-3 bg-surface-border rounded-full -left-[38px] top-2 border-2 border-background"></div><h4 class="text-body-lg font-headline-md text-on-background font-semibold">Millennium Fellowship</h4><div class="text-body-sm font-body-sm text-on-surface-variant mt-1 mb-4">2023 · Global Leadership Program</div><ul class="list-none flex flex-col gap-2 text-body-sm font-body-sm text-on-surface-variant"><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-surface-border before:rounded-full">Selected for a leadership program by MCN and UNAI</li><li class="relative pl-4 before:content-[''] before:absolute before:left-0 before:top-2 before:w-1.5 before:h-1.5 before:bg-surface-border before:rounded-full">Advanced Sustainable Development Goals through impact projects</li></ul></div></div>
+<a class="mt-8 flex text-body-sm font-body-sm text-teal-accent items-center gap-1 hover:underline underline-offset-4" href="https://www.linkedin.com/in/hafsah-anibaba/">
+                        View learning history <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
 </div>
 </div>
 </div>
-<footer>
-<div class="footer-logo">Hafsah<span>.</span></div>
-<div class="footer-tagline">Geophysicist · Signal Analysis · AI Engineering</div>
-<div class="footer-social">
-<a aria-label="Email" href="mailto:hafsahanibaba@gmail.com"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg></a>
-<a aria-label="LinkedIn" href="https://www.linkedin.com/in/hafsah-anibaba"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg></a>
-<a aria-label="GitHub" href="https://github.com/hafsah2020"><svg fill="currentColor" height="22" viewbox="0 0 24 24" width="22"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.38-1.99 1.01-2.69-.1-.25-.44-1.27.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.54 1.37.2 2.39.1 2.64.63.7 1.01 1.6 1.01 2.69 0 3.83-2.34 4.68-4.57 4.92.36.31.68.92.68 1.85v2.75c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path></svg></a>
+</section>
+<!-- Research Section -->
+<section class="py-xxl px-lg border-t border-surface-border bg-surface-container-low" id="research">
+<div class="max-w-container-max mx-auto text-center flex flex-col items-center">
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase mb-4">Research</span>
+<h2 class="text-headline-lg font-headline-lg text-on-background mb-8">Published Technical <span class="italic text-teal-accent">Papers</span></h2>
+<a class="px-6 py-3 border border-surface-border bg-surface-container-lowest hover:border-teal-accent text-on-background font-body-sm text-body-sm rounded flex items-center gap-2 transition-colors" href="https://independent.academia.edu/HafsahFolashade" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-teal-accent">description</span>
+                View More Papers
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant">open_in_new</span>
+</a>
 </div>
-<div class="footer-links">
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#experience">Experience</a>
-<a href="#projects">Work</a>
-<a href="mailto:hafsahanibaba@gmail.com">Contact</a>
+</section>
+<!-- Contact Section -->
+<section class="py-xxl px-lg border-t border-surface-border" id="contact">
+<div class="max-w-container-max mx-auto text-center max-w-3xl">
+<span class="text-label-caps font-label-caps text-teal-accent tracking-widest uppercase mb-4 block">Get in Touch</span>
+<h2 class="text-headline-xl font-headline-xl text-on-background mb-8">Let's work <span class="italic text-teal-accent">together</span></h2>
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-surface-border mb-12"><p class="text-body-lg font-body-lg text-on-surface-variant" style="color: rgb(30, 41, 59);">If you're working on <strong class="text-on-background font-semibold">subsurface signal analysis, machine learning research, or graduate research opportunities in geophysics and AI</strong>, I want to hear from you.<br/><br/>Open to research collaborations and graduate research opportunities.</p></div>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a class="px-6 py-3 bg-teal-accent text-on-primary font-body-sm text-body-sm rounded flex items-center justify-center gap-2 hover:bg-teal-accent/90 transition-colors" href="mailto:hafsahanibaba@gmail.com">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+                    hafsahanibaba@gmail.com
+                </a>
+<a class="px-6 py-3 border border-surface-border bg-surface-container-lowest text-on-background font-body-sm text-body-sm rounded flex items-center justify-center gap-2 hover:border-teal-accent transition-colors" href="https://www.linkedin.com/in/hafsah-anibaba">
+                    LinkedIn: Hafsah Anibaba
+                </a>
+<a class="px-6 py-3 border border-surface-border bg-surface-container-lowest text-on-background font-body-sm text-body-sm rounded flex items-center justify-center gap-2 hover:border-teal-accent transition-colors" href="https://github.com/hafsah2020">
+                    GitHub: @Hafsah2020
+                </a>
 </div>
-<div class="footer-copy">© 2026 Hafsah Anibaba · Lagos, Nigeria</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-surface-border w-full py-xl mt-xxl">
+<div class="max-w-container-max mx-auto px-lg flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="text-label-caps font-label-caps text-on-surface-variant">
+                © 2026 Hafsah Anibaba · Lagos, Nigeria
+            </div>
+<div class="flex gap-6 flex-wrap justify-center">
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-amber-accent transition-colors duration-150 underline-offset-4 hover:underline" href="https://www.linkedin.com/in/hafsah-anibaba">LinkedIn</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-amber-accent transition-colors duration-150 underline-offset-4 hover:underline" href="https://github.com/hafsah2020">GitHub</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-amber-accent transition-colors duration-150 underline-offset-4 hover:underline" href="https://independent.academia.edu/HafsahFolashade">Academia</a>
+<a class="text-label-caps font-label-caps text-on-surface-variant hover:text-amber-accent transition-colors duration-150 underline-offset-4 hover:underline" href="https://orcid.org/0009-0009-0507-9524">ORCID</a>
+</div>
+</div>
 </footer>
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-    const menuToggle = document.getElementById('menuToggle');
-    const navDrawer = document.getElementById('navDrawer');
-    const drawerOverlay = document.getElementById('drawerOverlay');
-    const drawerLinks = document.querySelectorAll('.drawer-links a');
-
-    function toggleMenu() {
-        navDrawer.classList.toggle('active');
-        drawerOverlay.classList.toggle('active');
-        const icon = menuToggle.querySelector('.material-symbols-outlined');
-        if (navDrawer.classList.contains('active')) {
-            icon.textContent = 'close';
-            document.body.style.overflow = 'hidden';
-        } else {
-            icon.textContent = 'menu';
-            document.body.style.overflow = '';
-        }
-    }
-
-    menuToggle.addEventListener('click', toggleMenu);
-    drawerOverlay.addEventListener('click', toggleMenu);
-    drawerLinks.forEach(link => link.addEventListener('click', toggleMenu));
-
-    const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-            }
-        });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    document.querySelectorAll('.reveal, .reveal-left').forEach(el => revealObserver.observe(el));
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
-            if (target) {
-                window.scrollTo({
-                    top: target.offsetTop - 60,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-});
-</script>
 </body></html>
